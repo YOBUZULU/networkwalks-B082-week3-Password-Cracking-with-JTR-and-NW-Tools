@@ -36,15 +36,15 @@ W3-Password-Cracking/
 ├── README.md
 ├── W3-PM1-JohnTheRipper-Johnny/
 │   ├── README.md
-│   ├── My-Locked-PDF1-hash.txt
-│   ├── My-Locked-PDF2-hash.txt
-│   ├── My-Locked-PDF3-hash.txt
+│   ├── My-Locked-PDF1-hash.pdf
+│   ├── My-Locked-PDF2-hash.pdf
+│   ├── My-Locked-PDF3-hash.pdf
 │   └── screenshots/
 └── W3-PM2-Networkwalks/
     ├── README.md
-    ├── My-Locked-PDF1-hash.txt
-    ├── My-Locked-PDF2-hash.txt
-    ├── My-Locked-PDF3-hash.txt
+    ├── My-Locked-PDF1-hash.pdf
+    ├── My-Locked-PDF2-hash.pdf
+    ├── My-Locked-PDF3-hash.pdf
     └── screenshots/
 ```
 
